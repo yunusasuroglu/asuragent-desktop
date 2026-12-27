@@ -132,4 +132,4 @@ asuragent/
 
 ## License
 
-No license file is currently included. Add a license before redistributing or accepting external contributions so the project’s usage and contribution terms are clear.
+AsurAgent’s original code is licensed under the [MIT License](LICENSE). Third-party dependencies and components, including files under `vendor/`, remain subject to their own license terms and notices.
