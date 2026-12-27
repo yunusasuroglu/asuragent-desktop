@@ -10,7 +10,7 @@ AsurAgent brings an AI chat, a visible in-app browser, and practical website wor
 
 <!-- Add your application screenshot at this path, or change the path to match your image. -->
 
-![AsurAgent desktop application](docs/images/asuragent-dashboard.png)
+![AsurAgent desktop application](dashboard.jpeg)
 
 ## What you can do
 
