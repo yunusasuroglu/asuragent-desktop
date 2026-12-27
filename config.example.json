@@ -1,0 +1,15 @@
+{
+  "provider": "Gemini",
+  "model": "gemini-2.5-flash",
+  "language": "en",
+  "gemini_key": "",
+  "groq_key": "",
+  "openai_key": "",
+  "anthropic_key": "",
+  "gemini_image_model": "gemini-3-pro-image",
+  "speech_engine": "Piper (Local)",
+  "elevenlabs_key": "",
+  "elevenlabs_voice_id_en": "",
+  "elevenlabs_voice_id_de": "",
+  "elevenlabs_voice_id_tr": ""
+}
